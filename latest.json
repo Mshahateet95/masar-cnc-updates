@@ -1,8 +1,14 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/Mshahateet95/masar-cnc-updates/releases/download/v1.0.0/MasarCNC_Setup_1.0.0.exe",
-  "size": 165639548,
-  "sha256": "4954fb3fab3fb0f511decf339d01419f47c9067845fe629b62288187ed7555e0",
-  "notes_ar": ["أول نسخة"],
-  "notes_en": ["First release"]
+  "version": "1.1.0",
+  "url": "https://github.com/Mshahateet95/masar-cnc-updates/releases/download/v1.1.0/MasarCNC_Setup_1.1.0.exe",
+  "size": 165663653,
+  "sha256": "6eb6d3d933ee804c53253a7bde356a1ffbcb7721d89440fdde8c72c5b1e1a5c6",
+  "notes_ar": [
+    "التحديثات صارت بكبسة وحدة: بتنزل جوّا البرنامج وبتتثبّت لحالها والبرنامج بيرجع يفتح",
+    "بتقدر تكمل شغلك والتحديث عم ينزل"
+  ],
+  "notes_en": [
+    "Updates are now one click: they download inside the program, install by themselves and the program opens again",
+    "You can keep working while the update downloads"
+  ]
 }
