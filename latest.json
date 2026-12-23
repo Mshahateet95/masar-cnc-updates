@@ -1,14 +1,14 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/Mshahateet95/masar-cnc-updates/releases/download/v1.1.0/MasarCNC_Setup_1.1.0.exe",
-  "size": 165663653,
-  "sha256": "6eb6d3d933ee804c53253a7bde356a1ffbcb7721d89440fdde8c72c5b1e1a5c6",
+  "version": "1.2.0",
+  "url": "https://github.com/Mshahateet95/masar-cnc-updates/releases/download/v1.2.0/MasarCNC_Setup_1.2.0.exe",
+  "size": 167134349,
+  "sha256": "d94a5a1b7a6e77b2a696895aebc93d7804eb3b19def11772642c88efdf3cd978",
   "notes_ar": [
-    "التحديثات صارت بكبسة وحدة: بتنزل جوّا البرنامج وبتتثبّت لحالها والبرنامج بيرجع يفتح",
-    "بتقدر تكمل شغلك والتحديث عم ينزل"
+    "تبويب جديد: زخارف الزوايا، بتنحط لحالها على كل زاوية بالشكل",
+    "ارفع من جهازك: زاوية من رسمتك، والبرنامج بيجهّزها للقص"
   ],
   "notes_en": [
-    "Updates are now one click: they download inside the program, install by themselves and the program opens again",
-    "You can keep working while the update downloads"
+    "New tab: corner ornaments, placed in every corner of the shape",
+    "Import your own: a corner from your drawing, made ready to cut"
   ]
 }
