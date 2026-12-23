@@ -1,14 +1,12 @@
 {
-  "version": "1.2.0",
-  "url": "https://github.com/Mshahateet95/masar-cnc-updates/releases/download/v1.2.0/MasarCNC_Setup_1.2.0.exe",
-  "size": 167134349,
-  "sha256": "d94a5a1b7a6e77b2a696895aebc93d7804eb3b19def11772642c88efdf3cd978",
+  "version": "1.3.0",
+  "url": "https://github.com/Mshahateet95/masar-cnc-updates/releases/download/v1.3.0/MasarCNC_Setup_1.3.0.exe",
+  "size": 174575294,
+  "sha256": "da55559f7b0622ef2f29d33da35311e7a4e0a4c4d1254512525da72d5ebe7f97",
   "notes_ar": [
-    "تبويب جديد: زخارف الزوايا، بتنحط لحالها على كل زاوية بالشكل",
-    "ارفع من جهازك: زاوية من رسمتك، والبرنامج بيجهّزها للقص"
+    "شريط زخرفة حول الميدالية (5 أشرطة)، وبوابات جاهزة: 16 بوابة و10 ضلف مفردة و6 تيجان، على مقاس الفتحة."
   ],
   "notes_en": [
-    "New tab: corner ornaments, placed in every corner of the shape",
-    "Import your own: a corner from your drawing, made ready to cut"
+    "An ornament strip around the medallion (5 strips), and ready gates: 16 gates, 10 single leaves and 6 crowns, sized to the opening."
   ]
 }
