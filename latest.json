@@ -1,12 +1,18 @@
 {
-  "version": "1.3.0",
-  "url": "https://github.com/Mshahateet95/masar-cnc-updates/releases/download/v1.3.0/MasarCNC_Setup_1.3.0.exe",
-  "size": 174575294,
-  "sha256": "da55559f7b0622ef2f29d33da35311e7a4e0a4c4d1254512525da72d5ebe7f97",
+  "version": "1.5.4",
+  "url": "https://github.com/Mshahateet95/masar-cnc-updates/releases/download/v1.5.4/MasarCNC_Setup_1.5.4.exe",
+  "size": 186917487,
+  "sha256": "1a3e363ab5641fb3de3f9f1f5c3dc1847470c0ee2b706f5cfc8e1b0aa1c6a835",
   "notes_ar": [
-    "شريط زخرفة حول الميدالية (5 أشرطة)، وبوابات جاهزة: 16 بوابة و10 ضلف مفردة و6 تيجان، على مقاس الفتحة."
+    "بوابات: طقم كامل، وتدرّج في الخصوصية، وأنماط جاهزة بنقرة واحدة، وعرض ليلي، وورقة بثلاثة خيارات للزبون.",
+    "باب الحديد: لوحة مقبض مستطيلة أو دائرية، أو فتحة دائرية، أو بلا مقبض، مع إطار وزوايا حول الضلفتين معًا.",
+    "حافة الضلفة تبقى متصلة تحت الميدالية، والإطار يظهر كاملًا مهما صغر الهامش الخارجي.",
+    "إصلاح الميدالية MED-019، وتحديث دليل المستخدم بالعربية والإنجليزية."
   ],
   "notes_en": [
-    "An ornament strip around the medallion (5 strips), and ready gates: 16 gates, 10 single leaves and 6 crowns, sized to the opening."
+    "Gates: full set, graded privacy, one-click styles, night view and a sheet with three options for the customer.",
+    "Iron door: rectangular or round handle plate, a round opening, or no handle, with the frame and corners around both leaves together.",
+    "The leaf's edge stays closed under a medallion, and the frame shows in full however small the outer margin is.",
+    "Medallion MED-019 fixed, and the user manual updated in Arabic and English."
   ]
 }
