@@ -1,18 +1,20 @@
 {
-  "version": "1.6.0",
-  "url": "https://github.com/Mshahateet95/masar-cnc-updates/releases/download/v1.6.0/MasarCNC_Setup_1.6.0.exe",
-  "size": 187981352,
-  "sha256": "c7833e4c81a75450a460f74688c8edcea876124ae790f86a25ba2a7198b08318",
+  "version": "1.7.0",
+  "url": "https://github.com/Mshahateet95/masar-cnc-updates/releases/download/v1.7.0/MasarCNC_Setup_1.7.0.exe",
+  "size": 189909080,
+  "sha256": "9573953a399f6e71600feb4b1b15fd8b9d0824f73df13b2c0008d8aa011ee575",
   "notes_ar": [
-    "المناطق داخل الإطار: إذا كان في الملف إطار داخل إطار، تُعبَّأ كل منطقة وحدها بزخرفة أو شريط، أو تبقى مفتوحة أو مصمتة.",
-    "حجم الزخرفة لكل منطقة وحدها، بحجم واحد فوق وعلى الجانبين وفي القاعدة.",
-    "يُقص الإطار الداخلي مع الخارجي قطعة واحدة، أو قطعة منفصلة بخلوص تحدده.",
+    "النقش البارز: حوّل التصميم إلى مجسّم بارز أو غائر، أو افتح ملف STL واحفظه.",
+    "الحفر على الراوتر بريشتين، واحدة للتخشين وأخرى للتنعيم، مع مشاهدة حركة الريشة.",
+    "مكتبة عدد موسّعة، مع إمكانية إضافة الريش الخاصة بك.",
+    "ملف مناسب للماكينة: Mach3 وMach4 وGRBL وLinuxCNC وNcStudio، أو أوامر تكتبها بنفسك.",
     "تحديث دليل المستخدم بالعربية والإنجليزية."
   ],
   "notes_en": [
-    "Areas inside the frame: when the file has a frame inside a frame, fill each area on its own with an ornament or a strip, or leave it open or solid.",
-    "An ornament size for each area, the same at the top, at the sides and in the base.",
-    "Cut the inner frame in one piece with the outer one, or as a separate piece with a clearance you set.",
+    "Relief carving: turn a design into a raised or sunken relief, or open and save an STL file.",
+    "Router carving with two bits, one to rough and one to finish, and a view of the bit moving.",
+    "A larger tool library, and you can add your own bits.",
+    "A file to suit the machine: Mach3, Mach4, GRBL, LinuxCNC, NcStudio, or commands you write yourself.",
     "The user manual updated in Arabic and English."
   ]
 }
