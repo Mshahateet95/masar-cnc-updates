@@ -1,18 +1,18 @@
 {
-  "version": "1.5.4",
-  "url": "https://github.com/Mshahateet95/masar-cnc-updates/releases/download/v1.5.4/MasarCNC_Setup_1.5.4.exe",
-  "size": 186917487,
-  "sha256": "1a3e363ab5641fb3de3f9f1f5c3dc1847470c0ee2b706f5cfc8e1b0aa1c6a835",
+  "version": "1.6.0",
+  "url": "https://github.com/Mshahateet95/masar-cnc-updates/releases/download/v1.6.0/MasarCNC_Setup_1.6.0.exe",
+  "size": 187981352,
+  "sha256": "c7833e4c81a75450a460f74688c8edcea876124ae790f86a25ba2a7198b08318",
   "notes_ar": [
-    "بوابات: طقم كامل، وتدرّج في الخصوصية، وأنماط جاهزة بنقرة واحدة، وعرض ليلي، وورقة بثلاثة خيارات للزبون.",
-    "باب الحديد: لوحة مقبض مستطيلة أو دائرية، أو فتحة دائرية، أو بلا مقبض، مع إطار وزوايا حول الضلفتين معًا.",
-    "حافة الضلفة تبقى متصلة تحت الميدالية، والإطار يظهر كاملًا مهما صغر الهامش الخارجي.",
-    "إصلاح الميدالية MED-019، وتحديث دليل المستخدم بالعربية والإنجليزية."
+    "المناطق داخل الإطار: إذا كان في الملف إطار داخل إطار، تُعبَّأ كل منطقة وحدها بزخرفة أو شريط، أو تبقى مفتوحة أو مصمتة.",
+    "حجم الزخرفة لكل منطقة وحدها، بحجم واحد فوق وعلى الجانبين وفي القاعدة.",
+    "يُقص الإطار الداخلي مع الخارجي قطعة واحدة، أو قطعة منفصلة بخلوص تحدده.",
+    "تحديث دليل المستخدم بالعربية والإنجليزية."
   ],
   "notes_en": [
-    "Gates: full set, graded privacy, one-click styles, night view and a sheet with three options for the customer.",
-    "Iron door: rectangular or round handle plate, a round opening, or no handle, with the frame and corners around both leaves together.",
-    "The leaf's edge stays closed under a medallion, and the frame shows in full however small the outer margin is.",
-    "Medallion MED-019 fixed, and the user manual updated in Arabic and English."
+    "Areas inside the frame: when the file has a frame inside a frame, fill each area on its own with an ornament or a strip, or leave it open or solid.",
+    "An ornament size for each area, the same at the top, at the sides and in the base.",
+    "Cut the inner frame in one piece with the outer one, or as a separate piece with a clearance you set.",
+    "The user manual updated in Arabic and English."
   ]
 }
